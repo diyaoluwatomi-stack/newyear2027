@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <meta name="description" content="A live New Year countdown that automatically uses your local time zone.">
+  <title>New Year Countdown 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">✦ THE COUNTDOWN IS ON ✦</p>
+    <h1>NEW YEAR <span>2027</span></h1>
+    <p class="subtitle">A new beginning awaits.</p>
+
+    <section class="countdown" aria-label="Time remaining until New Year">
+      <div class="time-box"><span id="days">--</span><small>DAYS</small></div>
+      <div class="time-box"><span id="hours">--</span><small>HOURS</small></div>
+      <div class="time-box"><span id="minutes">--</span><small>MINUTES</small></div>
+      <div class="time-box"><span id="seconds">--</span><small>SECONDS</small></div>
+    </section>
+
+    <p id="timezone" class="timezone" aria-live="polite">Detecting your local time zone…</p>
+    <h2 id="message" aria-live="polite">Something amazing is coming!</h2>
+    <p class="note">The countdown reaches midnight on January 1 in your location.</p>
+    <footer>HAPPY NEW YEAR ✦ 2027</footer>
+  </main>
+</body>
+</html>
